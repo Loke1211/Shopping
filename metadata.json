@@ -1,0 +1,6 @@
+{
+  "name": "ShopEasy - Modern E-Commerce Platform",
+  "description": "Dynamic e-commerce shopping platform with OTP authentication, role-based access, inventory/price management, Stripe/UPI payments, order history, real-time notifications, and admin analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
